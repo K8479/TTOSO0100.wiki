@@ -10,4 +10,4 @@ Tämä on harjoitustyön etusivu
 
 * GitHub K8479
 * Versionumero 0.01
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
