@@ -8,6 +8,6 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* GitHub K8479
+* GitHub K8479 Slack Gin
 * Versionumero 0.01
 * [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
