@@ -8,6 +8,14 @@ Tämä on harjoitustyön etusivu
 
 ## Johdatus
 
+## Palvelukuvaus
+## Vaatimusmäärittelytyön tilaaja
+## Vaatimusmäärittelyn toimittaja
+## Asiakastarina
+## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmäkuva (Stakeholder map)
+## Asiakaspolku (Customer Journey)
+## Yleiset käyttötapaukset (General Use Cases)
 ### Tiedot
 
 * GitHub K8479 Slack Gin
