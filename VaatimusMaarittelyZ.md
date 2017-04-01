@@ -30,7 +30,10 @@ Päättötyön ohjaajalle, tulee tieto sähköpostissa koulutusvastaavalta, ett�
 Ajan kuluessa opettajalle tulee ilmoitus järjestelmästä, että päättötyö raportista on saatavilla uusi versio, opettaja  voi ladata tämän ja lukaistuaan, syöttää järjestelmään korjausehdotukset ja lähettämään takaisin oppilaalle.
 
  Tämä toistuu monta kertaa kunnes työssä ei ole korjattavaa. Tässä kohtaa ohjaaja 1 merkkaa raportin 0.99V ja jakaa sen eteenpäin ohjaaja 2:lle joka ehdottaa vielä viimeiset korjaukset oppilaalle.
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmät ja Asiakasprofiilit(Stakeholders) 
+https://drive.google.com/file/d/0B3Nq56yrwQUOMEJkdFUyT29JU2c/view?usp=sharing
+## Profiilit (Profile descriptions)
+
 ## Sidosryhmäkuva (Stakeholder map)
 ## Asiakaspolku (Customer Journey)
 ## Yleiset käyttötapaukset (General Use Cases)
