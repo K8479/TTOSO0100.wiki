@@ -26,7 +26,10 @@ Asiakas haluaa mahdollisimman hyvin toimivan ja mahdollisiman autimatisoidun ohj
 Ohjaaja 1 asiakastarina
 
 Päättötyön ohjaajalle, tulee tieto sähköpostissa koulutusvastaavalta, että nyt pitäisi alkaa opinäytetyö ohjaajaksi. Tietoina mailissa voisi olla ketä ohjataan ja ehdotettu aihe.
-Ajan kuluessa opettajalle tulee ilmoitus järjestelmästä, että päättötyö raportista on saatavilla uusi versio, opettaja  voi ladata tämän ja lukaistuaan, syöttää järjestelmään korjausehdotukset ja lähettämään takaisin oppilaalle. Tämä toistuu monta kertaa kunnes työssä ei ole korjattavaa. Tässä kohtaa ohjaaja 1 merkkaa raportin 0.99V ja jakaa sen eteenpäin ohjaaja 2:lle joka ehdottaa vielä viimeiset korjaukset oppilaalle.
+
+Ajan kuluessa opettajalle tulee ilmoitus järjestelmästä, että päättötyö raportista on saatavilla uusi versio, opettaja  voi ladata tämän ja lukaistuaan, syöttää järjestelmään korjausehdotukset ja lähettämään takaisin oppilaalle.
+
+ Tämä toistuu monta kertaa kunnes työssä ei ole korjattavaa. Tässä kohtaa ohjaaja 1 merkkaa raportin 0.99V ja jakaa sen eteenpäin ohjaaja 2:lle joka ehdottaa vielä viimeiset korjaukset oppilaalle.
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 ## Sidosryhmäkuva (Stakeholder map)
 ## Asiakaspolku (Customer Journey)
