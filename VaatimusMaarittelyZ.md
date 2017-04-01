@@ -1,21 +1,6 @@
 
 ![](http://userdisk.webry.biglobe.ne.jp/006/365/54/N000/000/002/125438362020216316312_Fate_EXTRA.jpg)
 
-## Sisällysluettelo
-
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
 
 ## Johdatus
 (Karo) Tilaaja on esittänyt tilauksen, jossa suunniteltaisiin järjestelmä/ohjelma päättötyön arviointi prosessiin. Tilaajalla on oma tekoinen itse arviointi sivu jonka idea (itse arviointi) kuuluu ohjelmaan.
