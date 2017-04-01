@@ -31,7 +31,7 @@ Ajan kuluessa opettajalle tulee ilmoitus järjestelmästä, että päättötyö 
 
  Tämä toistuu monta kertaa kunnes työssä ei ole korjattavaa. Tässä kohtaa ohjaaja 1 merkkaa raportin 0.99V ja jakaa sen eteenpäin ohjaaja 2:lle joka ehdottaa vielä viimeiset korjaukset oppilaalle.
 ## Sidosryhmät ja Asiakasprofiilit(Stakeholders) 
-
+![]( Test/Arviointijärjestelmä Mind Up.PNG )
 ## Profiilit (Profile descriptions)
 
 ## Sidosryhmäkuva (Stakeholder map)
