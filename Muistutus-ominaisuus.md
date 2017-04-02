@@ -6,3 +6,7 @@ ilmoitus järjestelmästä oppilaalle "Et ole kuitannut ehdotettuja korjauksia j
 
 ### USE CASE
 * [Use Case](https://github.com/K8479/TTOSO0100/wiki/USE-CASE-Pallottelu)
+
+### Käyttäjätarinat
+
+ Haluaisi muistutuksia järjestelmästä siltä varalta että jokin pääsee kiireessä unohtumaan.
