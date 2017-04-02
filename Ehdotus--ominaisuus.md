@@ -7,4 +7,13 @@ Päättötyö aiheen ehdotus tapahtuisi lomakkeella, joka lähetetään järjest
 
 ### Käyttäjätarinat
 
- haluaisi, että ylimääräinen ravaaminen eliminoitaisiin ja päättötyö ehodus tulisi voida lähettää suoraan järjestelmässä.
+[Ossi Von Ohjajaz](https://github.com/K8479/TTOSO0100/wiki/1.1.1-Ossi-Von-Ohjajaz-(ohjaaja)) haluaisi, että ylimääräinen ravaaminen eliminoitaisiin ja päättötyö ehodus tulisi voida lähettää suoraan järjestelmässä.
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Käyttäjän pitää voida lähettää useampi ehdotus
+* Ehdotus pompottelu vaatii aina kommentit / mietteet
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* ilmoitus sähköpostiin
